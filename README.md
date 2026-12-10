@@ -1,4 +1,4 @@
-# Energy and Solar (solarcalc.netlify.app)
+# Energy and Solar (toolvanta-solarcalc.netlify.app)
 
 Energy and Solar is a free, browser-only set of calculators for homes and shops dealing with high electricity bills, load-shedding and the move to solar: AC size, UPS backup hours, panel and battery sizing, net metering, generator fuel and the electricity bill slab you are about to cross. It is built for Pakistan first and works anywhere you pay per unit and plan around outages. This README is the build prompt: an AI agent handed only this file must be able to finish the site to a high standard.
 
@@ -7,7 +7,7 @@ Energy and Solar is a free, browser-only set of calculators for homes and shops 
 | Item | Detail |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://solarcalc.netlify.app |
+| Live URL | https://toolvanta-solarcalc.netlify.app |
 | Category | E. Home, Building & Farm |
 | Sister projects | buildcalc (Construction Calculator), homecalc (Home Interior and Moving), farmcalc (Agriculture Tools) |
 | Local dev port | 4189 (`npm run dev`, http://localhost:4189) |
@@ -20,7 +20,7 @@ Energy and Solar is a free, browser-only set of calculators for homes and shops 
 
 ## 2. Prompt for the AI agent
 
-You are building Energy and Solar at solarcalc.netlify.app: 16 calculators about electricity use, backup power, solar, water pumping and fuel, for homes and shops in Pakistan and similar markets. None is finished yet. Your job is to build all 16, apply the identity in section 5, translate the site into 10 languages and make every page rank.
+You are building Energy and Solar at toolvanta-solarcalc.netlify.app: 16 calculators about electricity use, backup power, solar, water pumping and fuel, for homes and shops in Pakistan and similar markets. None is finished yet. Your job is to build all 16, apply the identity in section 5, translate the site into 10 languages and make every page rank.
 
 The users are bill payers, not electricians. They have a bill with units and slabs on it, a list of appliances, a UPS that dies before the light comes back, and a solar quote with numbers they cannot check. They want answers in their own terms: units per month, rupees per month, hours of backup, number of panels, years to pay back. Each tool must start from things they know (appliances, hours, the bill), show the working, and flag when a number depends on a rule or tariff that changes.
 
@@ -706,4 +706,4 @@ English stays at the root; ten locales are prefixed: `es` Spanish, `pt` Portugue
 - [ ] Lighthouse CI 95 or more in all categories on home and three tool pages.
 - [ ] Legal pages, cookie policy listing every `solarcalc:` key, sponsor list on every tool.
 - [ ] Two blog posts published with verified figures.
-- [ ] Deployed to https://solarcalc.netlify.app and checked on a phone.
+- [ ] Deployed to https://toolvanta-solarcalc.netlify.app and checked on a phone.

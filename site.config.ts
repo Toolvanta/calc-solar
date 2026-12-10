@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Energy and Solar",
   tagline: "Free Energy and Solar tools that run in your browser",
   description: "Energy and Solar for homes and shops dealing with bills and outages: AC tonnage calculator, Solar system size and payback calculator, UPS/inverter battery backup calculator, Home electrical load calculator, Water tank size calculator, Appliance running cost calculator, Net metering savings calculator, Generator fuel cost calculator, Water pump size calculator, Wire gauge calculator, LED bulb savings calculator, Fuel average calculator, Load-shedding schedule tracker, Solar panel count calculator, Battery bank size calculator, Electricity bill slab saver. Free tools that run in your browser — your files never leave your device.",
-  url: "https://solarcalc.netlify.app",
+  url: "https://toolvanta-solarcalc.netlify.app",
   theme: { accent: "#7bb2ea" },
   tools: [
     { slug: "", name: "AC tonnage calculator", description: "AC tonnage calculator — By room size and sun exposure. Free, private and works in your browser; nothing is uploaded." },

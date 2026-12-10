@@ -5,7 +5,7 @@
   "sideEffects": [
     "*.css"
   ],
-  "description": "Energy and Solar: free browser-only tools (solarcalc.netlify.app)",
+  "description": "Energy and Solar: free browser-only tools (toolvanta-solarcalc.netlify.app)",
   "scripts": {
     "dev": "next dev -p 4189",
     "build": "next build && node scripts/fix-export.mjs",
